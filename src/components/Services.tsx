@@ -1,25 +1,19 @@
 import {
-  FaCalendarAlt,
+  FaChartLine,
   FaCheck,
   FaCogs,
-  FaGlobe,
-  FaLifeRing,
-  FaRobot,
-  FaRocket,
-  FaShoppingCart,
+  FaDocker,
+  FaNetworkWired,
+  FaServer,
 } from "react-icons/fa";
-import { SiKubernetes } from "react-icons/si";
-import { useLang } from "@/i18n/LanguageContext";
+import { useLang } from "@/i18n/useLang";
 
 const iconMap: Record<string, React.ReactNode> = {
-  kubernetes: <SiKubernetes className="w-8 h-8 text-cyan-400" />,
-  rocket: <FaRocket className="w-8 h-8 text-cyan-400" />,
-  lifering: <FaLifeRing className="w-8 h-8 text-cyan-400" />,
-  globe: <FaGlobe className="w-8 h-8 text-cyan-400" />,
-  cart: <FaShoppingCart className="w-8 h-8 text-cyan-400" />,
-  calendar: <FaCalendarAlt className="w-8 h-8 text-cyan-400" />,
+  server: <FaServer className="w-8 h-8 text-cyan-400" />,
+  docker: <FaDocker className="w-8 h-8 text-cyan-400" />,
+  chart: <FaChartLine className="w-8 h-8 text-cyan-400" />,
   cogs: <FaCogs className="w-8 h-8 text-cyan-400" />,
-  robot: <FaRobot className="w-8 h-8 text-cyan-400" />,
+  network: <FaNetworkWired className="w-8 h-8 text-cyan-400" />,
 };
 
 export const Services = () => {
@@ -31,9 +25,7 @@ export const Services = () => {
       </h1>
       <p className="text-slate-400 text-center text-lg mt-4 max-w-3xl mx-auto">
         {t.services.subtitleBefore}{" "}
-        <span className="text-cyan-300 font-semibold">
-          YoaDevOps Consulting
-        </span>{" "}
+        <span className="text-cyan-300 font-semibold">YoaDevOps Consulting</span>{" "}
         {t.services.subtitleAfter}
       </p>
 

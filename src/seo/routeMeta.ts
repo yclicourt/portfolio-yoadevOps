@@ -19,10 +19,9 @@ export interface RouteMeta {
 const SITE = "https://yoadevops.vercel.app";
 
 const HOME_META: RouteMeta = {
-  title:
-    "YoaDevOps Consulting — Websites and systems for small businesses",
+  title: "YoaDevOps Consulting — Infrastructure. Automation. DevOps.",
   description:
-    "YoaDevOps Consulting builds the website, store, booking system or custom software your business needs, with price and scope in writing before we start. Landing from $250, online store from $500. 100% remote, for Latin America and Europe.",
+    "YoaDevOps Consulting: Linux infrastructure, networking and network automation, Docker deployments, monitoring and observability, and DevOps automation. Scope and price in writing before we start. 100% remote for LATAM and Europe.",
   ogUrl: `${SITE}/`,
   canonical: `${SITE}/`,
 };

@@ -24,7 +24,7 @@ export const services = [
       "Production-ready Kubernetes cluster (k3s / Kubernetes)",
       "GitOps delivery with ArgoCD",
       "CI/CD pipelines (GitHub Actions / GitLab CI)",
-      "Observability: Prometheus, Grafana, Loki, AlertManager",
+      "Observability: OpenTelemetry, OpenObserve, Zabbix, Checkmk",
       "Infrastructure as Code with Terraform & Ansible",
       "Handover docs + team walkthrough",
     ],

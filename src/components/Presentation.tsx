@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { FaWhatsapp } from "react-icons/fa";
-import { useLang } from "@/i18n/LanguageContext";
+import { useLang } from "@/i18n/useLang";
 
 // Typewriter moderno: escribe el titular UNA vez y se queda — sin
 // borrar, sin bucle, sin cambiar de frase. Al terminar, el cursor se

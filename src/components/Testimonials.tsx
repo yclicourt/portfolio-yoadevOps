@@ -1,6 +1,6 @@
 import { FaQuoteLeft } from "react-icons/fa";
 import { testimonials } from "@/constants/testimonials";
-import { useLang } from "@/i18n/LanguageContext";
+import { useLang } from "@/i18n/useLang";
 
 export const Testimonials = () => {
   const { t: dict } = useLang();
@@ -15,6 +15,9 @@ export const Testimonials = () => {
           YoaDevOps Consulting
         </span>
         {dict.testimonials.subtitleAfter}
+      </p>
+      <p className="text-slate-500 text-center text-sm mt-3 max-w-3xl mx-auto">
+        {dict.testimonials.note}
       </p>
 
       <div className="grid grid-cols-1 gap-8 md:grid-cols-2 mt-12 max-w-5xl mx-auto">

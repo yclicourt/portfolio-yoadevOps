@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Pipeline Doctor CI audit diagram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1a2f"/>
+      <stop offset="55%" stop-color="#071322"/>
+      <stop offset="100%" stop-color="#030914"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#38bdf8" stroke-width="1">
+    <path d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200M0 600h1200"/>
+    <path d="M150 0v675M300 0v675M450 0v675M600 0v675M750 0v675M900 0v675M1050 0v675"/>
+  </g>
+  <text x="70" y="105" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" font-weight="700">pipeline-doctor</text>
+  <text x="70" y="145" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22">CI audit · deploy health · SARIF</text>
+  <g transform="translate(70 215)">
+    <rect width="1060" height="300" rx="22" fill="#020817" fill-opacity="0.72" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="2"/>
+    <g transform="translate(30 26)">
+      <circle cx="0" cy="0" r="7" fill="#f87171"/>
+      <circle cx="26" cy="0" r="7" fill="#fbbf24"/>
+      <circle cx="52" cy="0" r="7" fill="#34d399"/>
+      <text x="80" y="7" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">$ npx pipeline-doctor</text>
+    </g>
+    <g transform="translate(40 90)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22">
+      <text x="0" y="0" fill="#94a3b8">✓ workflow</text>
+      <text x="300" y="0" fill="#94a3b8">✓ secrets</text>
+      <text x="560" y="0" fill="#94a3b8">✓ deps</text>
+      <text x="790" y="0" fill="#94a3b8">✓ deploy</text>
+      <text x="0" y="58" fill="#f472b6">✗ unpinned-action</text>
+      <text x="300" y="58" fill="#67e8f9">6 checks</text>
+      <text x="560" y="58" fill="#67e8f9">276 tests</text>
+      <text x="790" y="58" fill="#a78bfa">SARIF</text>
+      <text x="0" y="116" fill="#94a3b8">→ Harbor digest</text>
+      <text x="300" y="116" fill="#94a3b8">→ ArgoCD sync</text>
+      <text x="560" y="116" fill="#94a3b8">→ rollout</text>
+      <text x="790" y="116" fill="#94a3b8">→ HTTP/TLS</text>
+    </g>
+    <path d="M40 245 H1020" stroke="url(#line)" stroke-width="3" filter="url(#glow)"/>
+    <g fill="#22d3ee">
+      <circle cx="40" cy="245" r="10"/>
+      <circle cx="355" cy="245" r="10"/>
+      <circle cx="670" cy="245" r="10"/>
+      <circle cx="1020" cy="245" r="10" fill="#a78bfa"/>
+    </g>
+  </g>
+  <text x="70" y="600" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">One command that tells you if your pipeline is safe before it costs you the repo.</text>
+</svg>

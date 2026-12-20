@@ -8,16 +8,15 @@ import { Presentation } from "./components/Presentation";
 import { Process } from "./components/Process";
 import { Projects } from "./components/Projects";
 import { Services } from "./components/Services";
-import { TechServices } from "./components/TechServices";
 import { Testimonials } from "./components/Testimonials";
 import { Background } from "./components/common/Background";
 import { ButtonUp } from "./components/common/ButtonUp";
 import { useRouteMeta } from "./seo/routeMeta";
 
-// La web es ahora la de YoaDevOps Consulting: una sola ruta ("/").
-// La página /mipymes se eliminó: los servicios son los mismos para
-// negocios dentro y fuera de Cuba, así que no hay nada que separar.
-// Vercel sirve index.html para cualquier ruta (vercel.json).
+// YoaDevOps Consulting: una sola ruta ("/"). El orden sigue la propuesta
+// acordada: Home → About → Services → How we work → Projects & Case
+// Studies → Testimonials → FAQ → Contact. Vercel sirve index.html en
+// cualquier ruta (vercel.json).
 function App({ children }: { children?: ReactNode }) {
   useRouteMeta();
 
@@ -26,10 +25,8 @@ function App({ children }: { children?: ReactNode }) {
       <div>
         <Background>
           <main className="relative z-10 pt-24">
-            <section id="header">
+            <section id="home">
               <Header />
-            </section>
-            <section>
               <Presentation />
             </section>
             <section id="about">
@@ -38,22 +35,19 @@ function App({ children }: { children?: ReactNode }) {
             <section id="services" className="mt-20">
               <Services />
             </section>
-            <section id="process" className="mt-20">
+            <section id="how-we-work" className="mt-20">
               <Process />
+            </section>
+            <section id="projects" className="mt-20">
+              <Projects />
             </section>
             <section id="testimonials" className="mt-20">
               <Testimonials />
             </section>
-            <section id="projects">
-              <Projects />
-            </section>
-            <section id="tech-services" className="mt-20">
-              <TechServices />
-            </section>
             <section id="faq" className="mt-20">
               <Faq />
             </section>
-            <section id="contact">
+            <section>
               <Contact />
             </section>
             <ButtonUp />
